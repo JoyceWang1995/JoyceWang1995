@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Jiayao (Jade) Wang
 
-<!--
-**JoyceWang1995/JoyceWang1995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI UX Designer | Design Engineer
 
-Here are some ideas to get you started:
+I connect user research, interaction design and development
+to build AI-assisted tools for real-world workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MSc Design and Digital Media, University of Edinburgh.
+
+## Technology Stack
+
+- **Frontend:** JavaScript, Vue.js, HTML, CSS, Tailwind CSS
+- **Backend and data:** Python, PHP, MySQL
+- **Integration:** REST APIs, language-model integration
+- **Design:** Figma, interaction design, design systems,
+  accessibility and usability testing
+
+## What I Work On
+
+- AI-assisted project management for construction
+- Spa operations dashboards and task-allocation workflows
+- Interfaces that support transparency and user control
+
+## Currently Developing
+
+My knowledge of algorithms, machine learning and
+systematic evaluation of AI applications.
+
+## Portfolio
+
+[View my design portfolio](https://jiayaoportfolio.framer.website/)
